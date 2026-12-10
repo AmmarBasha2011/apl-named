@@ -3,7 +3,7 @@
  "package": "named",
  "version": "1.0.0",
  "title": "مكتبة named للغة APL",
- "description": "مكتبة named للغة APL. كلمات عربية للغة APL تلف حزمة named.",
+ "description": "أنواع مسمّاة في بايثون بأسماء عربية: قراءة الاسم والوحدة وتعيينهما.",
  "entry": "named_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
