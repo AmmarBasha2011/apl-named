@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة named للغة APL
 
 مكتبة named للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `named`.
